@@ -389,7 +389,7 @@ PRODUCT_COPY_FILES += \
 
 # crDroid OTA Updater
 PRODUCT_PRODUCT_PROPERTIES += \
-    ro.lineage.updater.uri=https://raw.githubusercontent.com/cat12300000/crdroid_fleur_ota/main/ota.json
+    ro.lineage.updater.uri=https://raw.githubusercontent.com/cat12300000/crdroid_fleur/main/ota.json
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/fleur/fleur-vendor.mk)
