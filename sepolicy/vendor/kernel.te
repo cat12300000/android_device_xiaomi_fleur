@@ -1,0 +1,8 @@
+# The gen4m driver (running in mtk_wmtd_worker) probes for the optional debug
+# files wifi.cfg and txpowerctrl.cfg on each Wi-Fi power on. They don't exist on
+# this device and the driver falls back to its built-in defaults.
+# - request_firmware() also searches /mnt/vendor (fw_path[] in firmware_loader)
+# - the /data/misc/wifi fallback is 0770 wifi:wifi, so root needs DAC overrides
+# Granting these is forbidden by platform neverallows, so only silence them.
+dontaudit kernel mnt_vendor_file:dir search;
+dontaudit kernel self:capability { dac_override dac_read_search };
