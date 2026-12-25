@@ -196,3 +196,6 @@ WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 
 # Inherit the proprietary files
 include vendor/xiaomi/fleur/BoardConfigVendor.mk
+
+# Prebuilt libraries (MIUI Camera)
+BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true

@@ -221,6 +221,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.hardware_keystore.km41.xml
 
+# MIUI Camera
+$(call inherit-product-if-exists, packages/apps/MIUICamera/MIUICamera.mk)
+
 # Lights
 PRODUCT_PACKAGES += \
     android.hardware.light-service.lineage
