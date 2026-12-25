@@ -10,6 +10,17 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from device makefile.
 $(call inherit-product, device/xiaomi/fleur/device.mk)
 
+# AxionOS
+AXION_CAMERA_REAR_INFO := 108,8,2,2
+AXION_CAMERA_FRONT_INFO := 16
+AXION_MAINTAINER := cat
+AXION_PROCESSOR := MediaTek_Helio_G96
+
+BYPASS_CHARGE_SUPPORTED := true
+TARGET_DISABLE_EPPE := true
+TARGET_DOZE_SIDE_FPS_PULSE_SUPPORTED := true
+TARGET_INCLUDE_AXFX := true
+
 # Inherit some common LineageOS stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
