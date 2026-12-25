@@ -1,0 +1,13 @@
+# Credit t.me/mars300809
+# 1. Fast Charging 33W (Xiaomi batterysecret: sysfs + sysfs_usb_nonplat + sysfs_batteryinfo)
+# Android 17 uses sysfs_typec here; Android 16 keeps that type private and fleur labels
+# the typec port as sysfs_usb_nonplat.
+allow batterysecret sysfs:file { read write open getattr };
+allow batterysecret sysfs:dir { read open search getattr };
+allow batterysecret sysfs:lnk_file { read getattr };
+allow batterysecret sysfs_usb_nonplat:file { read write open getattr };
+allow batterysecret sysfs_usb_nonplat:dir { read open search getattr };
+allow batterysecret sysfs_usb_nonplat:lnk_file { read getattr };
+allow batterysecret sysfs_batteryinfo:file { read write open getattr };
+allow batterysecret sysfs_batteryinfo:dir { read open search getattr };
+allow batterysecret sysfs_batteryinfo:lnk_file { read getattr };
